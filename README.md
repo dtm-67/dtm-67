@@ -1,6 +1,6 @@
 # Hi, I'm Dev Mehta 👋
 
-**Aspiring Data Analyst / Junior Developer** based in Nashik, India. I turn raw data into clear answers using Python, SQL, Excel and web dashboards.
+**Aspiring Data Analyst / Junior Developer** based in Mumbai, India. I turn raw data into clear answers using Python, SQL, Excel and web dashboards.
 
 - 🔍 Currently looking for **Data Analyst, Junior Data Analyst, BI/MIS Analyst or Junior Developer** roles
 - 📍 Open to **Mumbai, Bangalore, Pune or remote** · can join **immediately**
